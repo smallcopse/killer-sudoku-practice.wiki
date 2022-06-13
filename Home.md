@@ -40,6 +40,8 @@ npm install react-color --save
 npm install @types/react-color
 npm install reactcss --save
 npm install @types/reactcss --save
+
+npm install react-konva konva --save
 ```
 
 https://smallcopse.github.io/react-practice/
